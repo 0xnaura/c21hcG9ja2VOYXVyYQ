@@ -12,37 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Naura =====
-[1]Naura       |06:47:27 | 27-12-2026| login OK @vnaaura | score=5100 rank=721
-[1]Naura       |06:47:27 | 27-12-2026| serverTime=2026-12-27T06:47:27.000Z local=2026-12-27T06:47:27.459Z
+[1]Naura       |07:39:52 | 28-12-2026| login OK @vnaaura | score=5130 rank=715
+[1]Naura       |07:39:52 | 28-12-2026| serverTime=2026-12-28T07:39:52.000Z local=2026-12-28T07:39:52.920Z
 --> [1]Naura menjalankan: Claim Daily
-[1]Naura       |06:47:28 | 27-12-2026| daily: OK +10 poin score=5110
---> [1]Naura menjalankan: Auto All Tasks (2 pending)
-[1]Naura       |06:47:30 | 27-12-2026| [1/2] d75d18d3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213706443491705 | proof=https://x.com/vnaaura/status/2137077406629979407
-[1]Naura       |06:47:30 | 27-12-2026| delay 10s...
-[1]Naura       |06:47:41 | 27-12-2026| [2/2] 55678f5a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213706443491705 | proof=https://x.com/vnaaura/status/2137077575861327783
-[1]Naura       |06:47:41 | 27-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Naura       |06:47:42 | 27-12-2026| [1/1] d75d18d3 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137064434917056 | proof=https://x.com/vnaaura/status/2137077523288216062
+[1]Naura       |07:39:54 | 28-12-2026| daily: OK +10 poin score=5140
+--> [1]Naura menjalankan: Auto All Tasks (3 pending)
+[1]Naura       |07:39:55 | 28-12-2026| [1/3] 693ef72a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"693ef72a-4c07-41af-9733-41413c3f0403","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213742327517741 | proof=https://x.com/vnaaura/status/2137452876446426638
+[1]Naura       |07:39:55 | 28-12-2026| delay 10s...
+[1]Naura       |07:40:06 | 28-12-2026| [2/3] 3a095dcb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"693ef72a-4c07-41af-9733-41413c3f0403","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213742327517741 | proof=https://x.com/vnaaura/status/2137453070121443864
+[1]Naura       |07:40:06 | 28-12-2026| delay 10s...
+[1]Naura       |07:40:18 | 28-12-2026| [3/3] b2a10bb6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"693ef72a-4c07-41af-9733-41413c3f0403","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213742327517741 | proof=https://x.com/vnaaura/status/2137453222753705753
+[1]Naura       |07:40:18 | 28-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Naura       |07:40:19 | 28-12-2026| [1/1] 693ef72a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"693ef72a-4c07-41af-9733-41413c3f0403","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137423275177414 | proof=https://x.com/vnaaura/status/2137453309040664458
 --> [1]Naura menjalankan: Watch Anime
-[1]Naura       |06:47:43 | 27-12-2026| watch: semua video sudah completed
+[1]Naura       |07:40:19 | 28-12-2026| watch: semua video sudah completed
 --> [1]Naura menjalankan: Read Article
-[1]Naura       |06:47:43 | 27-12-2026| news: 38/38 artikel selesai dibaca
-[1]Naura       |06:47:44 | 27-12-2026| mint eligibility: {"userId":"1641491002455384064","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vnaaura","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Naura       |06:47:44 | 27-12-2026| news: semua artikel sudah dibaca
+[1]Naura       |07:40:20 | 28-12-2026| news: 38/38 artikel selesai dibaca
+[1]Naura       |07:40:20 | 28-12-2026| mint eligibility: {"userId":"1641491002455384064","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vnaaura","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Naura       |07:40:20 | 28-12-2026| news: semua artikel sudah dibaca
 --> [1]Naura menjalankan: Quiz Anime
 --> [1]Naura menjalankan: Music Missions (realtime, bisa lama!)
-[1]Naura       |06:47:45 | 27-12-2026| music: kedua misi sudah tercapai, stop
-[1]Naura       |06:47:45 | 27-12-2026| mission music-listens-10: sudah diklaim
-[1]Naura       |06:47:45 | 27-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naura       |06:47:45 | 27-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| music: kedua misi sudah tercapai, stop
+[1]Naura       |07:40:21 | 28-12-2026| mission music-listens-10: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naura menjalankan: Claim Missions
-[1]Naura       |06:47:45 | 27-12-2026| mission music-listens-10: sudah diklaim
-[1]Naura       |06:47:45 | 27-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naura       |06:47:45 | 27-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| mission music-listens-10: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naura       |07:40:21 | 28-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naura menjalankan: Check Eligibility
 
 --- eligibility [1]Naura ---
-  @vnaaura | score=5100 rank=721
-  tasks    [############--------] 3/5
+  @vnaaura | score=5130 rank=715
+  tasks    [##########----------] 3/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -53,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Naura menjalankan: Read Manga
-[1]Naura       |06:47:48 | 27-12-2026| manga: 0/13 chapter belum completed
+[1]Naura       |07:40:23 | 28-12-2026| manga: 0/13 chapter belum completed
 --> [1]Naura menjalankan: Get Gift
-[1]Naura       |06:47:49 | 27-12-2026| gift: 3/12 belum diterima
-[1]Naura       |06:47:50 | 27-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naura       |06:47:52 | 27-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naura       |06:47:55 | 27-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naura       |07:40:25 | 28-12-2026| gift: 3/12 belum diterima
+[1]Naura       |07:40:26 | 28-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naura       |07:40:28 | 28-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naura       |07:40:30 | 28-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Naura menjalankan: Setup Profile
-[1]Naura       |06:47:57 | 27-12-2026| profile: bio="https://x.com/vnaaura" fav=oshi rewardAt=1791682195
-[1]Naura       |06:47:57 | 27-12-2026| profile: bonus sudah diklaim, skip
+[1]Naura       |07:40:33 | 28-12-2026| profile: bio="https://x.com/vnaaura" fav=oshi rewardAt=1791682195
+[1]Naura       |07:40:33 | 28-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Naura menjalankan: Bind Wallet
-[1]Naura       |06:47:58 | 27-12-2026| wallet: sudah terikat 5dASuPFpys... (solana)
+[1]Naura       |07:40:33 | 28-12-2026| wallet: sudah terikat 5dASuPFpys... (solana)
 
 == RINGKASAN ==
-- Naura: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Naura: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
